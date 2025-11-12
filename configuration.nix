@@ -132,7 +132,7 @@
       theme = "agnoster";
     };
     shellAliases = {
-      rebuild = "sudo nixos-rebuild switch";
+      rebuild = "sudo nixos-rebuild switch --impure --flake ~/nixos-config";
     };
   };
 
